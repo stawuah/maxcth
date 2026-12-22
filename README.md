@@ -82,5 +82,5 @@ The program is in [`programs/token2022-lab/src`](programs/token2022-lab/src):
 
 ## Related
 
-[rssol-memory](https://github.com/stawuah/rssol-memory) is a full exercise path from
+[The Solana Ghana curriculum](https://github.com/stawuah/solana-ghana/tree/main/curriculum) is a full exercise path from
 Rust basics to production Solana programs.
