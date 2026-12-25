@@ -1,4 +1,4 @@
-use maxcth::{
+use witness::{
     required_extension_names, required_extensions, EXT_INTEREST_BEARING, EXT_METADATA_POINTER,
     EXT_PAUSABLE, EXT_TRANSFER_FEE,
 };

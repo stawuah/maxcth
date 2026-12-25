@@ -13,7 +13,7 @@ pub use token_extensions::*;
 declare_id!("6wsvHvrzfizTZaS6tuXceC34xGqw2qZuFdrNrRnyNK5n");
 
 #[program]
-pub mod maxcth {
+pub mod witness {
     use super::*;
 
     pub fn initialize_config(

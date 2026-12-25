@@ -6,7 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-maxcth = "6wsvHvrzfizTZaS6tuXceC34xGqw2qZuFdrNrRnyNK5n"
+witness = "6wsvHvrzfizTZaS6tuXceC34xGqw2qZuFdrNrRnyNK5n"
 
 [provider]
 cluster = "localnet"

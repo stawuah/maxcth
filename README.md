@@ -1,9 +1,9 @@
-# Maxcth
+# Witness
 
 **An Anchor practice project for learning how Solana Token-2022 programs check the tokens they accept.**
 
 Token-2022 mints can carry extensions such as transfer fees or a pause switch. A
-program that accepts any mint can be surprised by them. Maxcth is a small safety
+program that accepts any mint can be surprised by them. Witness is a small safety
 gate: an admin registers a mint only after the program has checked its owner,
 decimals and required extensions.
 
@@ -21,8 +21,8 @@ decimals and required extensions.
 Install [Rust](https://rustup.rs), then:
 
 ```bash
-git clone https://github.com/stawuah/maxcth.git
-cd maxcth
+git clone https://github.com/stawuah/witness.git
+cd witness
 cargo test --locked
 ```
 

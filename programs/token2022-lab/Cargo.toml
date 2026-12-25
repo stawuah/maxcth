@@ -1,12 +1,12 @@
 [package]
-name = "maxcth"
+name = "witness"
 version = "0.1.0"
-description = "Maxcth: a Token-2022 learning product"
+description = "Witness: a Token-2022 learning product"
 edition = "2021"
 
 [lib]
 crate-type = ["cdylib", "lib"]
-name = "maxcth"
+name = "witness"
 
 [features]
 default = []
